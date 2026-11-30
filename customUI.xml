@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui">
+  <ribbon>
+    <tabs>
+      <tab id="tabTextBeautify" label="文本框美化">
+        <group id="grpBeautify" label="一键美化（先选中形状）">
+          <button id="btnStyle1" label="样式1&#10;叠放卡片" size="large" onAction="ApplyStyle1"/>
+          <button id="btnStyle2" label="样式2&#10;互锁标签" size="large" onAction="ApplyStyle2"/>
+          <button id="btnStyle3" label="样式3&#10;帽檐叠放" size="large" onAction="ApplyStyle3"/>
+          <button id="btnStyle4" label="样式4&#10;底部卡槽" size="large" onAction="ApplyStyle4"/>
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>
